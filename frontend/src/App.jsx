@@ -40,7 +40,7 @@ import {
 
 import "./App.css";
 
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://eko-sathi-ai-backend-2026.onrender.com";
 
 const ACTION_TYPES = [
   "Personalized Follow-up",
@@ -976,7 +976,7 @@ function App() {
                 <AlertTriangle size={16} /> {error}
               </p>
               <p className="panel-subtitle">
-                Check that Flask is running at http://127.0.0.1:5000.
+                Check that the deployed backend is available.
               </p>
             </div>
           )}
